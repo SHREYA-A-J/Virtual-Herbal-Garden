@@ -1,0 +1,363 @@
+/* -----------------
+   General Body & Navbar
+------------------ */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f0fff0;
+  color: #333;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  background: #2e7d32;
+  padding: 15px 40px;
+  color: #fff;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar ul li a.active {
+  color: #c8e6c9;
+}
+
+/* -----------------
+   Page & Cards
+------------------ */
+.page {
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: none;
+  text-align: center;
+}
+
+#home {
+  display: block;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+.card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 15px;
+  text-align: center;
+  width: 250px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 1rem;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+}
+
+.card h3 {
+  margin: 0.5rem 0;
+  color: #2e7d32;
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* -----------------
+   Back Button
+------------------ */
+.back-btn {
+  background: #2e7d32;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #1b5e20;
+}
+
+/* -----------------
+   Quiz Container
+------------------ */
+#mcq, #image, #jumbled {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+/* -----------------
+   MCQ Card Styling
+------------------ */
+.quiz-question {
+  margin-bottom: 20px;
+  background: #e8f5e9;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.quiz-question:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.15);
+}
+
+.quiz-option {
+  display: block;
+  width: 100%;
+  background: #a5d6a7;
+  color: #1b5e20;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin: 6px 0;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.quiz-option:hover {
+  background: #66bb6a;
+  color: #fff;
+}
+
+/* Correct/Incorrect Highlights */
+.correct {
+  background-color: #c8e6c9 !important;
+  border: 2px solid #2e7d32;
+}
+
+.incorrect {
+  background-color: #ffcdd2 !important;
+  border: 2px solid #c62828;
+}
+
+/* -----------------
+   Image Quiz Styling
+------------------ */
+.image-question, .jumbled-question {
+  margin-bottom: 20px;
+  background: #e8f5e9;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+}
+
+.image-question img {
+  margin: 10px 0;
+  border: 3px solid #c8e6c9;
+  border-radius: 12px;
+  max-width: 100%;
+  display: block;
+}
+
+.image-question input,
+.jumbled-question input {
+  padding: 10px;
+  border: 2px solid #81c784;
+  border-radius: 8px;
+  margin-top: 10px;
+  margin-right: 8px;
+  width: calc(100% - 120px);
+  max-width: 300px;
+}
+
+.image-question button,
+.jumbled-question button {
+  background: #388e3c;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.image-question button:hover,
+.jumbled-question button:hover {
+  background: #2e7d32;
+}
+
+.jumbled-question strong {
+  color: #1b5e20;
+  font-size: 1.2rem;
+}
+/* -----------------
+   Image Quiz Card Styling
+------------------ */
+.image-question {
+  margin-bottom: 20px;
+  background: #e0f2f1; /* light green background */
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.image-question:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.15);
+}
+
+.image-question img {
+  max-width: 250px;  /* smaller and uniform width */
+  max-height: 200px; /* control height */
+  width: auto;
+  height: auto;
+  border: 3px solid #81c784;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  object-fit: contain; /* keeps aspect ratio */
+}
+
+.image-question input {
+  padding: 10px;
+  border: 2px solid #388e3c;
+  border-radius: 8px;
+  width: 70%;
+  max-width: 250px;
+  margin-bottom: 10px;
+}
+
+.image-question button {
+  background: #2e7d32;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.image-question button:hover {
+  background: #1b5e20;
+}
+/* -----------------
+   Quiz Card Layout - Left Alignment
+------------------ */
+.quiz-question, .image-question, .jumbled-question {
+  background: #e8f5e9;             
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Align content to the left */
+  text-align: left;
+}
+
+.quiz-question:hover, .image-question:hover, .jumbled-question:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.15);
+}
+
+/* MCQ Options */
+.quiz-option {
+  display: block;
+  width: 90%;
+  max-width: 300px;
+  background: #a5d6a7;
+  color: #1b5e20;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin: 6px 0;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease;
+  text-align: left; /* Align option text to left */
+}
+
+/* Image & Jumbled Inputs */
+.image-question input, .jumbled-question input {
+  padding: 10px;
+  border: 2px solid #388e3c;
+  border-radius: 8px;
+  width: 70%;
+  max-width: 300px;
+  margin-bottom: 10px;
+  font-size: 1rem;
+  text-align: left; /* Input text left-aligned */
+}
+
+/* Image */
+.image-question img {
+  max-width: 250px;
+  max-height: 200px;
+  width: auto;
+  height: auto;
+  border: 3px solid #81c784;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  object-fit: contain;
+  align-self: center; /* Keep image centered in card */
+}
+/* -----------------
+   Submit Button Styling (All Sections)
+------------------ */
+#submit-mcq, #submit-image, #submit-jumbled {
+  background: #4caf50;          /* green shade */
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 15px;
+  align-self: flex-end;          /* move button to bottom right of card */
+  transition: all 0.3s ease;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+}
+
+#submit-mcq:hover, #submit-image:hover, #submit-jumbled:hover {
+  background: #388e3c;          /* darker green on hover */
+  transform: translateY(-2px);
+  box-shadow: 0px 6px 12px rgba(0,0,0,0.25);
+}
+
+/* Score Display */
+#mcq-score, #image-score, #jumbled-score {
+  margin-top: 15px;
+  font-weight: bold;
+  color: #2e7d32;
+  font-size: 1.1rem;
+  text-align: center;
+}

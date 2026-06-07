@@ -1,0 +1,143 @@
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2e7d32;
+  padding: 12px 40px;
+  color: #fff;
+}
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.navbar ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+.navbar ul li a:hover,
+.navbar ul li a.active {
+  color: #c8e6c9;
+}
+
+/* Hero Section */
+.about-hero {
+  background: url('https://images.unsplash.com/photo-1524592094714-0f0654e20314') no-repeat center center/cover;
+  height: 60vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.about-hero .overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 50, 20, 0.6);
+}
+.hero-text {
+  position: relative;
+  color: white;
+  z-index: 1;
+}
+.hero-text h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+.hero-text p {
+  font-style: italic;
+  font-size: 1.2rem;
+}
+
+/* Vision & Mission */
+.vision-mission {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 50px 20px;
+  background: #f1f8f6;
+}
+.vision-mission .card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  width: 300px;
+  text-align: center;
+}
+
+/* Timeline */
+.timeline {
+  padding: 50px 20px;
+  background: #f9fff9;
+  text-align: center;
+}
+.timeline h2 {
+  margin-bottom: 30px;
+  color: #2e7d32;
+}
+.timeline-container {
+  position: relative;
+  max-width: 800px;
+  margin: auto;
+}
+.timeline-container::after {
+  content: "";
+  position: absolute;
+  width: 4px;
+  background: #2e7d32;
+  top: 0; bottom: 0;
+  left: 50%;
+  margin-left: -2px;
+}
+.timeline-item {
+  padding: 20px;
+  width: 50%;
+  position: relative;
+}
+.timeline-item.left { left: 0; }
+.timeline-item.right { left: 50%; }
+.timeline-item .content {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.timeline-item.left .content { margin-right: auto; }
+.timeline-item.right .content { margin-left: auto; }
+
+/* Fun Facts */
+.fun-facts {
+  padding: 50px 20px;
+  text-align: center;
+  background: #e8f5e9;
+}
+.fact-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  font-size: 3rem;
+}
+.fact {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+.fact:hover {
+  transform: scale(1.3);
+}
+#fact-display {
+  margin-top: 20px;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+/* Footer */
+footer {
+  background: #2e7d32;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}

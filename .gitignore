@@ -1,0 +1,8 @@
+node_modules/
+Git/
+*.glb
+3d models/
+images/models/
+models/
+.env
+herbal-backend/.env
